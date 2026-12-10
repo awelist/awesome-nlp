@@ -76,6 +76,7 @@
 
 ## Datasets
 
+- [ENABLE2K Word Chain & Ladder Graph](https://github.com/soler-yang/enable2k-word-chain-graph) - 79,648-word 4–8 letter ENABLE2K prefix-encoded lexicon and graph analyzer powering [getwordladder.com](https://getwordladder.com/).
 - [GLUE Benchmark](https://gluebenchmark.com/) - A collection of resources for evaluating natural language understanding systems.
 - [SQuAD (Stanford Question Answering Dataset)](https://rajpurkar.github.io/SQuAD-explorer/) - A dataset for reading comprehension and question answering tasks.
 - [CoNLL-2003](https://www.clips.uantwerpen.be/conll2003/ner/) - A dataset for named entity recognition.
