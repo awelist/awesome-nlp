@@ -73,6 +73,7 @@
 - [FastText](https://fasttext.cc/) - A library for efficient text classification and representation learning.
 - [Polyglot](https://polyglot.readthedocs.io/) - A multilingual NLP toolkit supporting various languages.
 - [LexRank](https://github.com/crabcamp/lexrank) - A text summarization library using graph-based ranking algorithms.
+- [money-regex-nlp-mcp](https://github.com/mheci/money-regex-nlp-mcp) - A zero-dependency JavaScript text analysis toolkit and MCP server for Flesch-Kincaid/Gunning-Fog/Coleman-Liau/ARI readability scoring, negation-aware lexicon sentiment analysis, n-gram extraction, and text similarity.
 
 ## Datasets
 
