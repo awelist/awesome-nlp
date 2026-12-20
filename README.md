@@ -82,6 +82,7 @@
 - [IMDB Reviews](https://ai.stanford.edu/~amaas/data/sentiment/) - A dataset for sentiment analysis.
 - [WikiText](https://blog.einstein.ai/the-wikitext-long-term-dependency-language-modeling-dataset/) - A collection of high-quality text from Wikipedia for language modeling tasks.
 - [tiny_qa_benchmark_pp](https://github.com/vincentkoc/tiny_qa_benchmark_pp/) – Multilingual question-answering dataset collection with tools for generating synthetic QA data.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) – Open CC BY 4.0 15-language medical and health reference corpus (2,235+ structured Markdown guides, Zenodo DOI 10.5281/zenodo.25181432), 5 SKILL.md skills, 16 WHO Asia-Pacific calculators, and zero-auth Remote MCP.
 
 ## Research Papers
 
