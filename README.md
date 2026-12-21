@@ -73,6 +73,7 @@
 - [FastText](https://fasttext.cc/) - A library for efficient text classification and representation learning.
 - [Polyglot](https://polyglot.readthedocs.io/) - A multilingual NLP toolkit supporting various languages.
 - [LexRank](https://github.com/crabcamp/lexrank) - A text summarization library using graph-based ranking algorithms.
+- [yoio](https://github.com/bitchballout/yoio-bot) - A Brazilian rule-based chatbot with no AI or language model, using bidirectional Markov chains, PCFG, POS tagging, BM25 and reranking; it learns from conversation.
 
 ## Datasets
 
