@@ -82,6 +82,7 @@
 - [IMDB Reviews](https://ai.stanford.edu/~amaas/data/sentiment/) - A dataset for sentiment analysis.
 - [WikiText](https://blog.einstein.ai/the-wikitext-long-term-dependency-language-modeling-dataset/) - A collection of high-quality text from Wikipedia for language modeling tasks.
 - [tiny_qa_benchmark_pp](https://github.com/vincentkoc/tiny_qa_benchmark_pp/) – Multilingual question-answering dataset collection with tools for generating synthetic QA data.
+- [StayLocal](https://github.com/Mine-FNL/staylocal) - Open-book extraction benchmark of 140 documents across seven subsets and four difficulty levels, scored on exact fields, evidence spans and abstention.
 
 ## Research Papers
 
